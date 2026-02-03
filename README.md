@@ -25,6 +25,14 @@ MintPad requires the following (pre-installed on Linux Mint):
 - Python 3.8+
 - GTK 3 (`python3-gi`, `gir1.2-gtk-3.0`)
 
+
+
+## Screenshots
+
+![MintPad Editor](screenshots/mintpad-main.png)
+
+
+
 ## Installation
 
 ### Quick Install (Recommended)
