@@ -1,0 +1,21 @@
+#!/usr/bin/make -f
+# Debian rules file for MintPad
+
+%:
+	dh $@
+
+override_dh_auto_install:
+	# Install the main application
+	install -D -m 755 notepad.py $(CURDIR)/debian/mintpad/usr/bin/mintpad
+	
+	# Install the desktop file
+	install -D -m 644 mintpad.desktop $(CURDIR)/debian/mintpad/usr/share/applications/mintpad.desktop
+	
+	# Install the icon
+	install -D -m 644 icons/mintpad.svg $(CURDIR)/debian/mintpad/usr/share/icons/hicolor/scalable/apps/mintpad.svg
+
+override_dh_auto_build:
+	# Nothing to build - pure Python
+
+override_dh_auto_test:
+	# Skip tests for now

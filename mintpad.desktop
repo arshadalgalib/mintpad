@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=MintPad
+GenericName=Text Editor
+Comment=A simple, auto-saving notepad
+Exec=mintpad
+Icon=/usr/share/icons/hicolor/256x256/apps/mintpad.png
+Terminal=false
+Categories=Utility;TextEditor;
+Keywords=text;editor;notepad;notes;scratchpad;
+StartupNotify=true
+MimeType=text/plain;

@@ -1,0 +1,23 @@
+Source: mintpad
+Section: utils
+Priority: optional
+Maintainer: MintPad Project <mintpad@example.com>
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.5.1
+Homepage: https://github.com/example/mintpad
+Rules-Requires-Root: no
+
+Package: mintpad
+Architecture: all
+Depends: ${misc:Depends}, python3, python3-gi, gir1.2-gtk-3.0
+Description: A simple, auto-saving notepad for Linux
+ MintPad is a lightweight, native GTK application that behaves like
+ Windows Notepad but with automatic saving. Your text is always saved
+ automatically - no save dialogs, no file choosers. Just type and close.
+ .
+ Features:
+  - Automatic saving with crash-safe writes
+  - Session persistence (text, cursor, window state)
+  - Native GTK3 interface following system theme
+  - Lightweight and fast
+  - Keyboard shortcuts (Ctrl+Z, Ctrl+Y, Ctrl+C/V/X, etc.)
